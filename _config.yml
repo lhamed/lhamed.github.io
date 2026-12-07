@@ -32,6 +32,7 @@ postbackground : universe.jpg
 # Analytics and webmaster tools stuff goes here
 google_analytics:   UA-149379019-1
 #google_verify:      
+naver_verify:       cec1ee3cd3e93b1eefffc5a91336f73ba4d65f16
 
 # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
